@@ -9,5 +9,14 @@
       1
     ],
     "contributor_ids": []
+  },
+  {
+    "id": 2,
+    "title": "Web App",
+    "description": "Build the frontend",
+    "due_date": "2025-12-31",
+    "owner_id": 1,
+    "task_ids": [],
+    "contributor_ids": []
   }
 ]

@@ -58,8 +58,7 @@ class Task:
 
     def __str__(self):
         assignee = f" | Assigned to: {self._assigned_to}" if self._assigned_to else ""
-        status_icon = {"pending": "⏳", "in-progress": "🔄", "complete": "✅"}.get(self._status, "❓")
-        return f"  {status_icon} [Task #{self._id}] {self._title} [{self._status}]{assignee}"
+        return f"[Task #{self._id}] {self._title} [{self._status}]{assignee}"
 
     def to_dict(self) -> dict:
         return {

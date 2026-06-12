@@ -2,7 +2,7 @@
   {
     "id": 1,
     "name": "Alice",
-    "email": "alice@example.com",
+    "email": "christine@example.com",
     "project_ids": [
       1,
       2
@@ -12,6 +12,26 @@
     "id": 2,
     "name": "James",
     "email": "james@example.com",
+    "project_ids": []
+  },
+  {
+    "id": 3,
+    "name": "Jane Doe",
+    "email": "jane@example.com",
+    "project_ids": []
+  },
+  {
+    "id": 4,
+    "name": "Joseph Musyoka",
+    "email": "musyokajose06@gmail.com",
+    "project_ids": [
+      3
+    ]
+  },
+  {
+    "id": 5,
+    "name": "John Kamau",
+    "email": "johnkamau@gmail.com",
     "project_ids": []
   }
 ]

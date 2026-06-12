@@ -18,5 +18,14 @@
     "owner_id": 1,
     "task_ids": [],
     "contributor_ids": []
+  },
+  {
+    "id": 3,
+    "title": "Task manager",
+    "description": "This is a school project",
+    "due_date": "2026-07-23",
+    "owner_id": 4,
+    "task_ids": [],
+    "contributor_ids": []
   }
 ]

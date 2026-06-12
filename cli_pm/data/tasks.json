@@ -1,9 +1,9 @@
 [
   {
     "id": 1,
-    "title": "Design homepage",
-    "status": "pending",
-    "assigned_to": "Alice",
+    "title": "OOP Project",
+    "status": "in-progress",
+    "assigned_to": "John",
     "project_id": 1
   }
 ]
